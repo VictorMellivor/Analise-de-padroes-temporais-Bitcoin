@@ -5,7 +5,7 @@
 
 **Pergunta:** agosto é realmente um mês fraco para o Bitcoin, e por quê?
 **Resposta:** sim, agosto fecha em queda na maioria dos anos, mas a queda típica é pequena e a explicação não é só "pressão vendedora". O padrão mais consistente é baixa liquidez no verão do hemisfério norte, que deixa o livro de ofertas frágil.
-**Número principal:** no CoinMarketCap, agosto fechou em queda em **9 de 11 anos (2014–2024)**; no Investing.com, em **8 de 11**. A mediana de agosto é de cerca de **-8,7%** nas duas fontes — bem mais negativa que a média, porque o agosto de 2017 (+64,2%) puxa a média para cima.
+**Número principal:** no CoinMarketCap, agosto fechou em queda em **9 de 11 anos (2014 a 2024)**; no Investing.com, em **8 de 11**. A mediana de agosto é de cerca de **-8,7%** nas duas fontes, bem mais negativa que a média, porque o agosto de 2017 (+64,2%) puxa a média para cima.
 
 ## 📌 Visão Geral
 Este repositório apresenta uma análise do Bitcoin a fim de desmistificar o comportamento por trás das quedas no mês de agosto, realizando triangulação de dados históricos e análise on-chain.
